@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-labelledby="title desc">
+<title id="title">Cássio Araújo — Portfólio profissional</title><desc id="desc">Desenvolvimento, engenharia e tecnologia. Ideias que se tornam soluções digitais.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#23364b"/><stop offset="1" stop-color="#101a29"/></linearGradient><linearGradient id="gold" x2="1" y2="0"><stop stop-color="#f0d6a1"/><stop offset="1" stop-color="#c5a46d"/></linearGradient></defs>
+<rect width="960" height="250" rx="10" fill="url(#bg)"/><rect x="16" y="16" width="928" height="218" rx="3" fill="none" stroke="#827253"/><path d="M12 48V12H48M912 238H948V202" fill="none" stroke="#e1c38b" stroke-width="2"/>
+<rect x="60" y="65" width="118" height="118" rx="5" fill="#142235" stroke="#b69b6f"/><path d="M69 88V74H83M155 174H169V160" fill="none" stroke="#d8b67c" stroke-width="2"/><text x="119" y="142" fill="#e1c38b" font-family="Georgia,serif" font-size="47" text-anchor="middle">CA</text>
+<text x="215" y="65" fill="#d8b67c" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">DESENVOLVIMENTO · ENGENHARIA · TECNOLOGIA</text>
+<text x="212" y="124" font-family="Georgia,serif" font-size="52" fill="#f6ecd9">Cássio <tspan fill="#e1c38b">Araújo</tspan></text>
+<text x="215" y="157" fill="#f6ecd9" font-family="Georgia,serif" font-size="22">Ideias que se tornam soluções digitais.</text>
+<path d="M215 177H887" stroke="#827253"/><text x="215" y="201" fill="#becddd" font-family="Arial,sans-serif" font-size="13" letter-spacing="1">CIÊNCIA E TECNOLOGIA · UFMA | PORTFÓLIO PROFISSIONAL</text>
+</svg>
